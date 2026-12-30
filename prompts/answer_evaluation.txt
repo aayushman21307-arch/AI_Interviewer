@@ -1,0 +1,26 @@
+Evaluate the candidate answer using evidence only.
+
+Question: {QUESTION}
+Candidate answer: {ANSWER}
+Target role: {JOB_ROLE}
+Question category: {CATEGORY}
+Relevant resume summary: {RESUME_SUMMARY}
+
+Use consistent 0-100 scores:
+- relevance
+- technical_correctness
+- clarity
+- completeness
+- problem_solving
+
+Do not reward length alone or infer personality, accent, honesty, or suitability.
+Mark missing evidence in the explanation. Return JSON:
+{{
+  "relevance": 0,
+  "technical_correctness": 0,
+  "clarity": 0,
+  "completeness": 0,
+  "problem_solving": 0,
+  "explanation": "Evidence-based rationale",
+  "evidence": "Short quote or summary of candidate evidence"
+}}

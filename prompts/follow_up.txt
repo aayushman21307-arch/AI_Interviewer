@@ -1,0 +1,15 @@
+Ask at most one useful follow-up question only if the candidate answer needs
+clarification or deeper evidence.
+
+Original question: {QUESTION}
+Candidate answer: {ANSWER}
+Relevant resume information: {RESUME_SUMMARY}
+Conversation context: {CONTEXT}
+
+Do not give an answer or reveal an ideal response.
+Return JSON:
+{{
+  "needed": true,
+  "question": "A concise clarifying or deepening question",
+  "reason": "Why the follow-up is useful"
+}}

@@ -1,0 +1,19 @@
+Analyse this candidate resume for the target role: {JOB_ROLE}
+
+Extract only information explicitly supported by the resume. Do not invent facts.
+Return JSON with exactly these fields:
+{{
+  "candidate_name": null or a string,
+  "education": [],
+  "skills": [],
+  "experience": [],
+  "projects": [],
+  "certifications": [],
+  "tools": [],
+  "achievements": [],
+  "missing": ["briefly state important missing information"],
+  "inferences": ["explicitly label any cautious inference"]
+}}
+
+Resume text:
+{RESUME_TEXT}

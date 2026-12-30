@@ -1,0 +1,20 @@
+Generate {QUESTION_COUNT} clear interview questions for the job role {JOB_ROLE}.
+Difficulty: {DIFFICULTY}.
+
+Use the structured resume summary below. At least three questions must relate to
+resume evidence when evidence exists. Do not repeat questions or invent experience.
+
+Resume summary:
+{RESUME_SUMMARY}
+
+Return JSON:
+{{
+  "questions": [
+    {{
+      "question_id": "q1",
+      "category": "Introduction and background",
+      "question": "The question text",
+      "evidence": "Specific resume evidence or empty string"
+    }}
+  ]
+}}
